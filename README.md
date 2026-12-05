@@ -3,9 +3,8 @@
 **Atharv Nuthi** · **Felipe Vahia Malliagros**
 
 Prova de conceito do Trabalho de Conclusão de Curso *Arquitetura PASE: autonomia
-supervisionada com agentes de IA no ciclo de vida de software, a partir de uma análise
-multidimensional do ecossistema* (Universidade Federal Fluminense, Instituto de Computação,
-2026; orientador: Prof. Troy Costa Kohwalter).
+supervisionada com agentes de IA no ciclo de vida de software* (Universidade Federal Fluminense,
+Instituto de Computação, 2026; orientador: Prof. Troy Costa Kohwalter).
 
 A ideia: deixar agentes de IA fazerem o máximo do ciclo de vida de um software, com uma
 pessoa decidindo onde a decisão tem consequência, e com tudo que dá para conferir por código
